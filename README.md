@@ -1,78 +1,42 @@
-# -btachANP-D8073_ITPR_Python_project.
-"Student Performance Record  project*
-students = [
-    {
-        "roll_no":1101,
-        "Name":"Rohit",
-        "Branch":"Data science",
-        "Python": 89,
-        "SQL":85,
-        "Excel":98,
-        "PowerBi":99
-    },
-    {
-        "roll_no":1102,
-        "Name":"Mohit",
-        "Branch":"Data science",
-        "Python": 81,
-        "SQL":89,
-        "Excel":94,
-        "PowerBi":96
-    }
-]
-def total_marks(students):
-    total = students["Python"] + students["SQL"] + students["Excel"] + students["PowerBi"]
-    return total
+# 📊 Student Performance Management System
 
-def average(students):
-    total = total_marks(students)
-    return total/4
+A lightweight Python script designed to store, evaluate, and generate formatted academic performance reports for students across multiple technical subjects (**Python, SQL, Excel, and PowerBI**).
 
-def perenctage(students):
-    total = total_marks(students)
-    return (total/400) * 100
-    
-def check_result(students):
-    if students["Python"] < 40:
-        return "Fail"
-    elif students["SQL"] < 40:
-        return "Fail"
-    elif students["Excel"] < 40:
-        return "Fail"
-    elif students["PowerBi"] < 40:
-        return "Fail"
-    else:
-        return "Pass"
+---
 
-def grade(students):
-    result = check_result(students)
-    if result == "Fail":
-        return "Fail"
-    avg = average(students)
-    if avg >=90:
-        return "A+"
-    elif avg >= 80:
-        return "A"
-    elif avg >=70:
-        return "B+"
-    elif avg >=60:
-        return "B"
-    elif avg >=50:
-        return "C"
-    elif avg >=40:
-        return "D"
-    else:
-        return "F"
+## 🚀 Features
 
-for i in students:
-    print("=====================================")
-    print("Student Performance Records")
-    print("="*40)
-    print("Student Roll no:",i["roll_no"])
-    print("Student Name:", i["Name"])
-    print("Total Marks:", total_marks(i))
-    print("Average Marks:",average(i))
-    print("Percentage Marks%:",perenctage(i))
-    print("Result", check_result(i))
-    print("Grade: ",grade(i))
-    print("=" * 40)
+- **Structured Data Storage:** Stores student profiles (Roll No, Name, Branch) and subject-wise marks using a list of dictionaries.
+- **Automated Calculations:** Computes total marks (out of 400), subject average, and overall percentage.
+- **Pass/Fail Evaluation:** Checks individual subject thresholds (minimum 40 marks required per subject to pass).
+- **Dynamic Grading System:** Assigns grades (`A+` down to `D` or `Fail`) based on overall average and pass status.
+- **Formatted Report Output:** Displays clean, structured performance records in the console for every student.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Language:** Python 3.x
+- **Core Concepts Used:** Lists, Dictionaries, Functions, Conditional Statements (`if-elif-else`), and Loops (`for`).
+
+---
+
+## 📋 Grading Criteria
+
+| Average Score | Grade | Status |
+| :--- | :---: | :---: |
+| **90 – 100** | `A+` | Pass |
+| **80 – 89** | `A` | Pass |
+| **70 – 79** | `B+` | Pass |
+| **60 – 69** | `B` | Pass |
+| **50 – 59** | `C` | Pass |
+| **40 – 49** | `D` | Pass |
+| **Below 40** *(in any subject)* | `Fail` | Fail |
+
+---
+
+## 💻 How to Run
+
+1. **Clone the repository** (or download the `.py` file):
+   ```bash
+   git clone https://github.com
